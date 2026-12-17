@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="website.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="services.html">
+          <h2 class="logo">
+            Sean<span style="color: #ffc857">'</span>s Portfolio<span
+              style="color: #ffc857"
+              >.</span
+            >
+          </h2>
+        </a>
+
+        <button
+          class="menu-toggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#home" class="active">Home</a>
+          <a href="about.html" class="about">About</a>
+          <a href="contact.html" class="contact">Let's Talk</a>
+          <a href="services.html" class="services">Services</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <div class="first-section">
+        <div class="main-pic">
+          <img src="./Hero image.JPG" alt="Portfolio Picture" />
+        </div>
+
+        <div class="main-text">
+          <p class="welcome-text">Welcome to my homepage</p>
+          <h1
+            style="
+              font-size: 70px;
+              color: #010146;
+              font-size: clamp(35px, 5vw, 65px);
+            "
+          >
+            Hi, I'm Aneke Sean
+          </h1>
+          <p class="home-paragraph">
+            I'm Sean, a creative DJ, animator, and front-end developer. I build
+            clean, minimal websites while growing my skills in creativity, from
+            Dj sets to animations to modern, user-friendly websites. If you'd
+            like to collaborate, book a set, or just connect, feel free to reach
+            out. Let's build something memorable.
+          </p>
+
+          <a href="about.html">
+            <input class="explore-button" type="button" value="Explore more" />
+          </a>
+        </div>
+      </div>
+
+      <div class="skills"></div>
+      <div style="margin: 5%">
+        <h1>Skills</h1>
+        <h3>Front-end Development</h3>
+      </div>
+      <section class="skill-cards" onclick="openModal('htmlModal')">
+        <marquee behavior="scroll" direction="like">
+          <div class="mcards">
+            <div class="card">
+              <h3>HTML & CSS</h3>
+              <hr />
+              <div class="sk">
+                <p>Building structured and beautiful websites.</p>
+              </div>
+            </div>
+
+            <div class="card2">
+              <h3>JavaScript</h3>
+              <hr />
+              <div class="sk">
+                <p>Creating interactive web experiences.</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Responsive Design</h3>
+              <hr />
+              <div class="sk">
+                <p>Adapting websites to every screen</p>
+              </div>
+            </div>
+          </div>
+        </marquee>
+      </section>
+
+      <!--popups here-->
+      <div class="modal" id="htmlModal">
+        <div class="modal-content">
+          <button onclick="closeModal('htmlModal')">&times;</button>
+          <h2>Front-end Dev</h2>
+          <p>I build responsive and user-friendly websites</p>
+
+          <h3>Technical skills</h3>
+          <ul>
+            <li>HTML5 - Structure and semantic markup</li>
+            <li>CSS3 - Styling and layouts</li>
+            <li>JavaScript - Website interactivity</li>
+            <li>CSS Flexbox and Grid</li>
+            <li>Responsive Web Design</li>
+            <li>Webite Deployment and hosting</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin: 5%">
+        <h3>Animations</h3>
+      </div>
+      <section class="skill-cards" onclick="openModal('animationModal')">
+        <marquee behavior="scroll" direction="like">
+          <div class="mcards">
+            <div class="card">
+              <h3>Story Boarding</h3>
+              <hr />
+              <div class="sk">
+                <p>Planning scenes,camera angles.</p>
+              </div>
+            </div>
+
+            <div class="card2">
+              <h3>Character design</h3>
+              <hr />
+              <div class="sk">
+                <p>Creating characters</p>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Frame by Frame 2d Animation</h3>
+              <hr />
+              <div class="sk">
+                <p>Creating animation with a sequence of individual drawings</p>
+              </div>
+            </div>
+          </div>
+        </marquee>
+      </section>
+
+      <!--second popup-->
+      <div class="modal" id="animationModal">
+        <div class="modal-content">
+          <button onclick="closeModal('animationModal')">&times;</button>
+          <h2>Animation</h2>
+          <p>
+            I explore story telling and bringing characters to life through
+            animation
+          </p>
+
+          <h3>Technical skills</h3>
+          <ul>
+            <li>Storyboarding</li>
+            <li>Character design</li>
+            <li>Frame by frame 2d animation</li>
+            <li>Scene Planning</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin: 5%">
+        <h3>DJ</h3>
+      </div>
+      <section class="skill-cards" onclick="openModal('musicModal')">
+        <marquee behavior="scroll" direction="like">
+          <div class="mcards">
+            <div class="card">
+              <h3>Music Mixing</h3>
+              <hr />
+              <div class="sk">
+                <p>Smooth transitions and seamless track blending.</p>
+              </div>
+            </div>
+
+            <div class="card2">
+              <h3>Music Selection & Genre Versatility</h3>
+              <hr />
+              <div class="sk">
+                <p>
+                  Curating playlists and versatility with blending various
+                  genres.
+                </p>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Crowd Engagement</h3>
+              <hr />
+              <div class="sk">
+                <p>Reading the room, understanding the crowd</p>
+              </div>
+            </div>
+          </div>
+        </marquee>
+      </section>
+
+      <!--Third popup-->
+      <div class="modal" id="musicModal">
+        <div class="modal-content">
+          <button onclick="closeModal('musicModal')">&times;</button>
+          <h2>Dj Flexy Fingaz</h2>
+          <p>Creating unforgettable music experiences</p>
+
+          <h3>Available for</h3>
+          <ul>
+            <li>Private parties</li>
+            <li>Birthdays</li>
+            <li>Weddings</li>
+            <li>Club events</li>
+            <li>Corprate events</li>
+          </ul>
+        </div>
+      </div>
+
+      <input type="button" value="Back to top ^" id="backToTop" />
+    </main>
+
+    <footer>
+      <p>&copy; All Rights Reserved 2026</p>
+    </footer>
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("show");
+        menuToggle.classList.toggle("show");
+      });
+
+      const isOpen = navLinks.classList.contains("show");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation" : "Open navigation"
+      );
+
+      navLinks.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          navLinks.classList.remove("show");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Open navigation");
+        });
+      });
+
+      //menu removal
+      document.addEventListener("click", function (event) {
+        const clickedInsideMenu = navLinks.contains(event.target);
+        const clickedMenuButton = menuToggle.contains(event.target);
+
+        if (!clickedInsideMenu && !clickedMenuButton) {
+          navLinks.classList.remove("show");
+          menuToggle.classList.remove("show");
+        }
+      });
+
+      //open popup
+      function openModal(id) {
+        document.getElementById(id).style.display = "flex";
+      }
+
+      //close popup
+      function closeModal(id) {
+        document.getElementById(id).style.display = "none";
+      }
+
+      //close when clicking outside the popup
+      document.querySelectorAll(".modal").forEach(function (modal) {
+        modal.addEventListener("click", function (event) {
+          if (event.target === modal) {
+            modal.style.display = "none";
+          }
+        });
+      });
+
+      //back to top button
+      const backToTop = document.getElementById("backToTop");
+
+      window.addEventListener("scroll", function () {
+        if (window.scrollY > 300) {
+          backToTop.classList.add("show");
+        } else {
+          backToTop.classList.remove("show");
+        }
+      });
+
+      //to scroll back to the top
+      backToTop.addEventListener("click", function () {
+        window.scrollTo({
+          top: 0,
+          behaviour: "smooth",
+        });
+      });
+    </script>
+  </body>
+</html>
