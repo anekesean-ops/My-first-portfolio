@@ -57,7 +57,12 @@
           >
             Hi, I'm Aneke Sean
           </h1>
+<<<<<<< HEAD
           <p class="home-paragraph">
+=======
+          <p class="home-paragraph"></p>
+          <p>
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
             I'm Sean, a creative DJ, animator, and front-end developer. I build
             clean, minimal websites while growing my skills in creativity, from
             Dj sets to animations to modern, user-friendly websites. If you'd
@@ -72,6 +77,7 @@
       </div>
 
       <div class="skills"></div>
+<<<<<<< HEAD
       <div style="margin: 5%">
         <h1>Skills</h1>
         <h3>Front-end Development</h3>
@@ -83,6 +89,19 @@
               <h3>HTML & CSS</h3>
               <hr />
               <div class="sk">
+=======
+        <div style="margin: 5%">
+          <h1>Skills</h1>
+          <h3>Front-end Development</h3>
+        </div>
+        <section class="skill-cards" onclick="openModal('htmlModal')">
+          <marquee behavior="scroll" direction="like">
+            <div class="mcards">
+              <div class="card">
+                <h3>HTML & CSS</h3>
+                <hr />
+                <div class="sk">
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
                 <p>Building structured and beautiful websites.</p>
               </div>
             </div>
@@ -111,6 +130,7 @@
         <div class="modal-content">
           <button onclick="closeModal('htmlModal')">&times;</button>
           <h2>Front-end Dev</h2>
+<<<<<<< HEAD
           <p>I build responsive and user-friendly websites</p>
 
           <h3>Technical skills</h3>
@@ -121,11 +141,23 @@
             <li>CSS Flexbox and Grid</li>
             <li>Responsive Web Design</li>
             <li>Webite Deployment and hosting</li>
+=======
+          <p>I build responsive and user-friendly website</p>
+
+          <h3>My skills</h3>
+          <ul>
+            <li>HTML5 - Website Structure</li>
+            <li>CSS3 - Styling and layout</li>
+            <li>JavaScript - interactivity</li>
+            <li>CSS Flexbox and Grid</li>
+            <li>Responsive Web Design</li>
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
           </ul>
         </div>
       </div>
 
       <div style="margin: 5%">
+<<<<<<< HEAD
         <h3>Animations</h3>
       </div>
       <section class="skill-cards" onclick="openModal('animationModal')">
@@ -135,6 +167,17 @@
               <h3>Story Boarding</h3>
               <hr />
               <div class="sk">
+=======
+          <h3>Animations</h3>
+        </div>
+      <section class="skill-cards" onclick="openModal('animationModal')">
+        <marquee behavior="scroll" direction="like">
+          <div class="mcards">
+              <div class="card">
+                <h3>Story Boarding</h3>
+                <hr />
+                <div class="sk">
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
                 <p>Planning scenes,camera angles.</p>
               </div>
             </div>
@@ -163,6 +206,7 @@
         <div class="modal-content">
           <button onclick="closeModal('animationModal')">&times;</button>
           <h2>Animation</h2>
+<<<<<<< HEAD
           <p>
             I explore story telling and bringing characters to life through
             animation
@@ -174,10 +218,22 @@
             <li>Character design</li>
             <li>Frame by frame 2d animation</li>
             <li>Scene Planning</li>
+=======
+          <p>I explore story telling and bringing characters to life through animation</p>
+
+          <h3>My skills</h3>
+          <ul>
+            <li>Storyboard</li>
+            <li>Character design</li>
+            <li>Frame by frame 2d animation</li>
+            <li>Scene Planning</li>
+            
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
           </ul>
         </div>
       </div>
 
+<<<<<<< HEAD
       <div style="margin: 5%">
         <h3>DJ</h3>
       </div>
@@ -233,6 +289,8 @@
       </div>
 
       <input type="button" value="Back to top ^" id="backToTop" />
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
     </main>
 
     <footer>
@@ -245,7 +303,11 @@
 
       menuToggle.addEventListener("click", function () {
         navLinks.classList.toggle("show");
+<<<<<<< HEAD
         menuToggle.classList.toggle("show");
+=======
+        menuToggle.classList.toggle('show');
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
       });
 
       const isOpen = navLinks.classList.contains("show");
@@ -263,6 +325,7 @@
         });
       });
 
+<<<<<<< HEAD
       //menu removal
       document.addEventListener("click", function (event) {
         const clickedInsideMenu = navLinks.contains(event.target);
@@ -277,10 +340,16 @@
       //open popup
       function openModal(id) {
         document.getElementById(id).style.display = "flex";
+=======
+      //open popup
+      function openModal(id) {
+        document.getElementById(id).style.display ='flex';
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
       }
 
       //close popup
       function closeModal(id) {
+<<<<<<< HEAD
         document.getElementById(id).style.display = "none";
       }
 
@@ -311,6 +380,20 @@
           behaviour: "smooth",
         });
       });
+=======
+        document.getElementById(id).style.display = 'none';
+
+      }
+
+      //close when clicking outside the popup
+      document.querySelectorAll('.modal').forEach(function(modal) {
+        modal.addEventListener('click', function(event){
+          if (event.target === modal) {
+            modal.style.display = 'none'
+          }
+        });
+      })
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
     </script>
   </body>
 </html>
