@@ -37,7 +37,23 @@ h2 {
 
 h2::first-letter {
   color: #ffc857;
+<<<<<<< HEAD
   font-size: xxx-large;
+=======
+<<<<<<< HEAD
+  font-size: xxx-large;
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+  font-size: xxx-large;
+=======
+  font-size: xx-large;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+  font-size: xx-large;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
   font-family: "Segoe script", cursive;
 }
 
@@ -88,7 +104,23 @@ header a.active {
   background-color: white;
   margin: 6px 0;
   border-radius: 5px;
+<<<<<<< HEAD
   transition: all 0.7s ease;
+=======
+<<<<<<< HEAD
+  transition: all 0.7s ease;
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+  transition: all 0.8s ease;
+=======
+  transition: all 0.7s ease;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+  transition: all 0.7s ease;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 }
 
 #home {
@@ -245,12 +277,34 @@ footer p {
   align-items: center;
   padding: 5%;
   width: 100%;
+<<<<<<< HEAD
   box-sizing: border-box;
+=======
+<<<<<<< HEAD
+  box-sizing: border-box;
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+  box-sizing: border-box;
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 }
 
 #about img {
   width: 100%;
   height: auto;
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
   display: block;
   justify-content: center;
   margin: auto;
@@ -262,6 +316,27 @@ footer p {
   font-size: 2rem;
   color: #666;
 }
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  align-self: center;
+  min-width: 500px;
+}
+
+
+<<<<<<< HEAD
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 
 #contact {
   background-color: #0000ff52;
@@ -272,6 +347,14 @@ footer p {
   background-color: white;
 }
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 /*.desktop-image {
   max-width: 100%;
   height: auto;
@@ -313,6 +396,25 @@ img {
 #backToTop.show {
   visibility: visible;
   opacity: 1;
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+.desktop-image {
+  display: block;
+}
+
+.mobile-image {
+  display: none;
+<<<<<<< HEAD
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 }
 /*
 #home {
@@ -363,9 +465,27 @@ img {
 }*/
 
 /* CONTACT SECTION */
+<<<<<<< HEAD
 #contacts {
   background-color: #0000ff52;
 }
+=======
+<<<<<<< HEAD
+#contacts {
+  background-color: #0000ff52;
+}
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+#contacts {
+  background-color: #0000ff52;
+}
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 
 .contact-section {
   padding: 90px 8%;
@@ -436,6 +556,14 @@ img {
   text-decoration: none;
 }
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 .email {
   transition: all 0.5s ease;
 }
@@ -445,12 +573,30 @@ img {
   transform: scale(1.3);
 }
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 .social-links {
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
 }
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 .social-links a {
   transition: all 0.5s ease;
 }
@@ -458,6 +604,20 @@ img {
 .social-links a:hover {
   color: #c69b43;
   transform: translateY(-5px);
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+.social-links a:hover {
+  color: #c69b43;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+.social-links a:hover {
+  color: #c69b43;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 }
 
 /* CONTACT FORM */
@@ -520,6 +680,14 @@ img {
   transform: translateY(-3px);
 }
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 #services {
   display: flex;
   justify-content: center;
@@ -527,6 +695,16 @@ img {
   height: 100vh;
 }
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 @media (max-width: 768px) {
   .navbar {
     flex-direction: row;
@@ -538,6 +716,20 @@ img {
     display: block;
     flex-direction: column;
     justify-content: center;
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+=======
+    gap: px;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+    gap: px;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
   }
 
   .menu-toggle span {
@@ -556,6 +748,14 @@ img {
     transform: translateY(-9px) rotate(-45deg);
   }
 
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
   header {
     height: 108px;
   }
@@ -568,18 +768,68 @@ img {
     height: calc(100vh - 108px);
     width: 50%;
     background-color: #01014694;
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+  
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #010146;
+<<<<<<< HEAD
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
     flex-direction: column;
     align-items: center;
     padding: 25px;
     gap: 25px;
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
     transform: translateX(100%);
     opacity: 0;
     transition: all 0.7s ease;
     z-index: 1010;
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+    transition: 0.7s ease-in-out;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+    transition: 0.7s ease-in-out;
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
   }
 
   .nav-links.show {
     display: flex;
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
     transform: translateX(0);
     opacity: 1;
     visibility: visible;
@@ -588,6 +838,16 @@ img {
   .home-paragraph {
     font-size: 1rem;
     color: #666;
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
   }
 
   #about {
@@ -596,16 +856,60 @@ img {
   }
 
   #about .mobile-image img {
+<<<<<<< HEAD
     width: 50%;
   }
 
+=======
+<<<<<<< HEAD
+    width: 50%;
+  }
+
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+    width: 50%;
+  }
+
+=======
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+    width: 100%;
+  }
+
+
+
+<<<<<<< HEAD
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
   .desktop-image {
     display: none;
   }
 
   .mobile-image {
     display: block;
+<<<<<<< HEAD
     width: 100%;
+=======
+<<<<<<< HEAD
+    width: 100%;
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+    width: 100%;
+=======
+    width: 10px;
+
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+    width: 10px;
+
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
   }
 
   .first-section {
@@ -629,6 +933,14 @@ img {
   .contact-form {
     padding: 25px 20px;
   }
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+<<<<<<< HEAD
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
 
   #backToTop {
     bottom: 100px;
@@ -637,6 +949,28 @@ img {
   .about-paragraphs {
     font-size: 1rem;
     color: black;
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+=======
+=======
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+}
+
+@media (max-width: 480px) {
+  .contact-heading h2 {
+    font-size: 2rem;
+  }
+
+  .contact-section {
+    padding: 55px 5%;
+<<<<<<< HEAD
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+=======
+>>>>>>> 0166433bd0823586c2245f4e7088d49b413dc198
+>>>>>>> 38d5fc1afe47cc8e9900b725473b1ff4cdb0639c
+>>>>>>> 44687ac123a05387d1593be5f32dd1016bfbf1bf
   }
 }
 
