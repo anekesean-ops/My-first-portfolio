@@ -88,7 +88,7 @@ header a.active {
   background-color: white;
   margin: 6px 0;
   border-radius: 5px;
-  transition: all 0.7s ease;
+  transition: all 0.8s ease;
 }
 
 #home {
